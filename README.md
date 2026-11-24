@@ -13,9 +13,7 @@ A simple Minecraft clone implemented in DirectX 12 with modern C++.
 
 ---
 
-```md
 ![DxMinecraft Screenshot](Assets/Screenshots/screenshot.png)
-```
 
 ## Getting Started
 
